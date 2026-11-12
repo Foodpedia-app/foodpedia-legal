@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Freshpedia Privacy Policy
 
-**Last updated: October 30, 2026**
+**Last updated: November 12, 2026**
 
 Freshpedia ("the app", "we", "us") is a guide that teaches you how to pick fresh food at the store.
 This policy explains what the app does and does not do with your information.
@@ -21,7 +21,7 @@ The app has no accounts, no sign-up, and no login.
 We never ask for your name, phone number, location, contacts, or payment details, and we never ask for access to your photo library.
 
 **One feature sends something, and only when you use it.** "Check it" lets you photograph an item so the app can tell you what it is and how ripe it looks.
-Reading the ripeness needs a server, so that picture is sent to be read and then immediately discarded.
+Reading the ripeness, and naming the item when your phone cannot, needs a server, so that picture is sent to be read and then immediately discarded.
 The next section describes exactly what happens.
 
 **The app also checks whether you have paid.** When it starts, and when you buy or restore, it asks our purchase service whether this installation holds a paid unlock.
@@ -49,18 +49,19 @@ The picture is held in the app's own private storage while you are looking at th
 
 ### What happens to the picture
 
-**Working out what the item is happens on your phone.**
-Recognising that you are holding an avocado is done entirely on your device, and that step never sends the picture anywhere.
+**Working out what the item is starts on your phone.**
+When your phone can recognise it on its own, that step never sends the picture anywhere.
+When it cannot tell, the picture is sent once to be named, as described below.
 
 **Judging how ripe it looks needs a server.**
-For that step, and only that step, the picture is sent over an encrypted (HTTPS) connection to our own service, hosted by Cloudflare, which passes it to **Google's Gemini API** to be read.
+For that step, and for naming an item your phone could not recognise, the picture is sent over an encrypted (HTTPS) connection to our own service, hosted by Cloudflare, which passes it to **Google's Gemini API** to be read.
 The answer comes back, and **the picture is discarded immediately.**
 
 We do not store it, we do not keep a copy, we do not use it to train anything, and it is never attached to you or to anything else you have done in the app.
 Google processes it for us under its API terms and does not use it to train its models.
 
-Meat and fish are never sent at all.
-The app will happily tell you what a cut of meat is, but it will not judge freshness from a photograph - your nose and hands are far better at that - so there is nothing to send.
+Meat and fish are never sent for a freshness read.
+The app will happily tell you what a cut of meat is - and if your phone cannot recognise it, that picture may be sent to be named, like any other item - but it will not judge freshness from a photograph, because your nose and hands are far better at that.
 
 ### The identifier that travels with each check
 
@@ -72,7 +73,7 @@ That count is stored on our server against the random identifier, expires on its
 
 ### When you have no signal
 
-The ripeness read is the one part of the app that needs a connection.
+The ripeness read, and naming an item your phone cannot recognise, are the only parts of the app that need a connection.
 Without one the app says so plainly and still shows you the hand-checks - the things a camera could never judge anyway, like weight, smell, and give.
 
 ## Information stored on your device
@@ -100,8 +101,8 @@ All guides, photographs, and reference material are bundled inside the app itsel
 Browsing guides does not require an internet connection, and opening a guide sends no request to us.
 The app does check your purchase status when it starts - see "Purchases" - but that check carries nothing about what you read, and the guides work offline either way.
 
-The one exception is the ripeness read in "Check it", which needs a connection because the reading happens on a server.
-Identifying an item and every hand-check the app teaches work offline.
+The one exception is "Check it": the ripeness read, and naming an item your phone cannot recognise, need a connection because that reading happens on a server.
+Every hand-check the app teaches works offline.
 
 ## Contacting support
 
@@ -162,7 +163,7 @@ We do not sell, rent, or trade your information, and we never transfer anything 
 Three companies handle data on our behalf, each for one feature and nothing else:
 
 - **Cloudflare** hosts the service your "Check it" photo is sent to, for as long as the check takes. It also stores the weekly count described above.
-- **Google** reads that photo through its Gemini API and returns the answer.
+- **Google** reads that photo through its Gemini API, to name the item or judge how ripe it looks, and returns the answer.
 - **RevenueCat** confirms whether this installation holds a paid unlock, and stores the purchase history against a random identifier. See "Purchases" above.
 
 All three act as our processors: they handle this data to provide the feature and for nothing else.

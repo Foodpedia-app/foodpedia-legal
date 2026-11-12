@@ -13,7 +13,7 @@ Standing in front of thirty avocados with no idea which one is ready is a small 
 
 **Three stages for produce, two for the counter.** Unripe, ripe, past it - with photographs of what each one actually looks like. Meat and fish get the only two answers that matter: take it home, or walk away.
 
-**Check it.** Point your camera at something and Freshpedia tells you what it is and how it looks. Identifying the item works offline, on your phone.
+**Check it.** Point your camera at something and Freshpedia tells you what it is and how it looks. Every hand-check it teaches works offline.
 
 **Recipes that start at the store.** Seasonal, and keyed to what you just learned to pick.
 
