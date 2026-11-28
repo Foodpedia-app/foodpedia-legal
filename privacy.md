@@ -2,16 +2,19 @@
 title: Privacy Policy
 ---
 
-# Freshpedia Privacy Policy
+# Privacy Policy for Freshpedia
 
-**Last updated: November 12, 2026**
+**Last updated: November 27, 2026**
 
 Freshpedia ("the app", "we", "us") is a guide that teaches you how to pick fresh food at the store.
 This policy explains what the app does and does not do with your information.
 
 The short version: **the app has no accounts, never asks who you are, and does not sell your information.**
 Nearly everything works on your device.
-Two things leave it, and both are explained in full below: the "Check it" camera feature, which only runs when you start it, and a purchase check that asks whether this installation has paid.
+Three things can leave it, each explained in full below.
+The "Check it" camera feature, which only runs when you start it.
+A purchase check that asks whether this installation has paid.
+And an access code, but only if you are given one and choose to enter it.
 
 ## Information we collect
 
@@ -50,30 +53,61 @@ The picture is held in the app's own private storage while you are looking at th
 ### What happens to the picture
 
 **Working out what the item is starts on your phone.**
-When your phone can recognise it on its own, that step never sends the picture anywhere.
+When your phone can recognize it on its own, that step never sends the picture anywhere.
 When it cannot tell, the picture is sent once to be named, as described below.
 
 **Judging how ripe it looks needs a server.**
-For that step, and for naming an item your phone could not recognise, the picture is sent over an encrypted (HTTPS) connection to our own service, hosted by Cloudflare, which passes it to **Google's Gemini API** to be read.
+For that step, and for naming an item your phone could not recognize, the picture is sent over an encrypted (HTTPS) connection to our own service, hosted by Cloudflare, which passes it to **Google's Gemini API** to be read.
 The answer comes back, and **the picture is discarded immediately.**
 
 We do not store it, we do not keep a copy, we do not use it to train anything, and it is never attached to you or to anything else you have done in the app.
 Google processes it for us under its API terms and does not use it to train its models.
 
+If you use the app in Vietnamese or Spanish, a ripeness read also says which of those languages the answer should be written in.
+That is a setting of the app, not information about you, and it is not stored.
+
 Meat and fish are never sent for a freshness read.
-The app will happily tell you what a cut of meat is - and if your phone cannot recognise it, that picture may be sent to be named, like any other item - but it will not judge freshness from a photograph, because your nose and hands are far better at that.
+The app will happily tell you what a cut of meat is - and if your phone cannot recognize it, that picture may be sent to be named, like any other item - but it will not judge freshness from a photograph, because your nose and hands are far better at that.
 
 ### The identifier that travels with each check
 
 Each check carries **a random identifier that your device creates the first time you use the feature**.
 It is not your name, your email, your phone's ID, or anything that can be traced back to you.
 
-It exists for exactly one purpose: our server counts how many checks that identifier has made this week, so the feature stays within its limit.
-That count is stored on our server against the random identifier, expires on its own, and has nothing else attached to it.
+Our server uses it for three things, and nothing else:
+
+- **Counting checks.** How many checks that identifier has made this week, so the feature stays within its limit. That count expires on its own.
+- **Remembering a paid answer.** If the purchase check below says this installation has paid, that "yes" is kept against this identifier (see the next paragraph).
+- **Access codes.** If you redeem one, the record that this identifier is unlocked is kept against it (see "Access codes").
+
+None of these records has your name, your email, or anything else about you attached.
+The identifier is also used, without being stored, to limit how many requests one installation can make in a minute.
+
+Like any web server, our service sees the IP address each request comes from.
+It uses it only to limit how many requests one network can make in a minute, and does not store it.
+
+Paid users get a larger weekly limit, so each check also carries the random identifier RevenueCat created for your installation (see "Purchases" below).
+Our server passes it to RevenueCat to ask one question - has this installation paid.
+When the answer is yes, our server keeps it so it does not have to ask on every check, and so a paid user is not turned away while RevenueCat is unreachable.
+It is stored against the random identifier for checks, together with the RevenueCat identifier it was asked about.
+It is checked again with RevenueCat every few hours, deleted as soon as RevenueCat says the answer is now no, and deleted automatically 30 days after it was last confirmed.
+A no is not kept at all.
+It is the same random identifier RevenueCat already holds, not your name, your email, or your store account.
+
+### Access codes
+
+We sometimes give out access codes that unlock the app for free - to app store reviewers, testers, or to put a problem right.
+They are never sold.
+
+If you enter one, the app sends the code and the random identifier for checks described above to our server, which checks the code and records that this identifier has redeemed it.
+That record is kept indefinitely - an access code does not expire - so the camera keeps knowing this installation is unlocked.
+The code's own record lists the random identifiers that have used it, next to a short note we wrote about why the code was issued.
+We keep those notes non-personal - something like "App Review" - and never write anyone's name there.
+Nothing about you is sent or kept beyond that.
 
 ### When you have no signal
 
-The ripeness read, and naming an item your phone cannot recognise, are the only parts of the app that need a connection.
+The ripeness read, and naming an item your phone cannot recognize, are the only parts of the app that need a connection.
 Without one the app says so plainly and still shows you the hand-checks - the things a camera could never judge anyway, like weight, smell, and give.
 
 ## Information stored on your device
@@ -84,9 +118,9 @@ The app saves a small amount of information locally on your device so it can rem
 - **Purchase status.** Whether premium content has been unlocked on this device.
 - **Your shopping list.** Items you add to the in-app list, including any item names you type yourself, quantities, which recipes an item came from, whether you have ticked it off, and when it was added.
 - **Sampler position.** Which guide is currently open as the free "Fruit of the Week", and when it last changed.
-- **A random identifier for "Check it".** Created on your device the first time you use the camera feature, and used only to count checks against the weekly limit, as described above.
+- **A random identifier for "Check it".** Created on your device the first time you use the camera feature, and used only for the three things described above: counting checks, remembering a paid answer, and access codes.
 
-Apart from that identifier - which is sent with each check and nothing else - this information is stored only in the app's private storage on your device.
+Apart from that identifier - which is sent with each check and with an access code you enter, and nothing else - this information is stored only in the app's private storage on your device.
 It is never transmitted to us, and we cannot see it.
 Deleting the app removes it from your device.
 
@@ -101,7 +135,7 @@ All guides, photographs, and reference material are bundled inside the app itsel
 Browsing guides does not require an internet connection, and opening a guide sends no request to us.
 The app does check your purchase status when it starts - see "Purchases" - but that check carries nothing about what you read, and the guides work offline either way.
 
-The one exception is "Check it": the ripeness read, and naming an item your phone cannot recognise, need a connection because that reading happens on a server.
+The one exception is "Check it": the ripeness read, and naming an item your phone cannot recognize, need a connection because that reading happens on a server.
 Every hand-check the app teaches works offline.
 
 ## Contacting support
@@ -173,6 +207,7 @@ They do not receive your name, your email, or any account of yours, because the 
 
 Because no personal information reaches us, there is nothing for us to retrieve, correct, or delete on your behalf.
 "Check it" photos are not stored, so there is no photo of yours for us to hold or hand back; the weekly count is kept against a random identifier that means nothing without your device, and it expires on its own.
+A remembered paid answer expires after 30 days; an access-code record is kept indefinitely, against that same random identifier.
 
 You remain in full control:
 

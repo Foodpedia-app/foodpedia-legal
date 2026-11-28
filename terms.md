@@ -65,7 +65,7 @@ TO THE MAXIMUM EXTENT PERMITTED BY LAW, WE WILL NOT BE LIABLE FOR ANY INDIRECT, 
 TO THE MAXIMUM EXTENT PERMITTED BY LAW, OUR TOTAL LIABILITY FOR ANY CLAIM RELATING TO THE APP WILL NOT EXCEED THE AMOUNT YOU PAID US FOR THE APP IN THE TWELVE MONTHS BEFORE THE CLAIM AROSE.
 
 Some jurisdictions do not allow certain warranty exclusions or liability limits, so parts of the two sections above may not apply to you.
-In those places, our liability is limited to the smallest extent the law allows.
+In those places, our liability is limited to the fullest extent the law allows.
 
 ## Changes to the app and these terms
 
